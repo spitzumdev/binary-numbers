@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Binary Place Value Trainer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="trainer">
+    <section class="place-value-panel">
+      <div class="top-row">
+        <h1>Place value</h1>
+        <span class="direction">ones place <span aria-hidden="true">→</span></span>
+      </div>
+
+      <div class="bit-grid" id="bitGrid" aria-label="Eight binary place values"></div>
+    </section>
+
+    <section class="result-panel" aria-live="polite">
+      <p class="equation" id="equation">
+        00000000<sub>2</sub> = 0<sub>10</sub>
+      </p>
+
+      <div class="decimal-control">
+        <label for="decimalSlider">Decimal value</label>
+        <output id="decimalOutput" for="decimalSlider">0</output>
+        <input
+          type="range"
+          id="decimalSlider"
+          min="0"
+          max="255"
+          step="1"
+          value="0"
+          aria-label="Decimal value from 0 to 255"
+        >
+      </div>
+    </section>
+  </main>
+</body>
+</html>
