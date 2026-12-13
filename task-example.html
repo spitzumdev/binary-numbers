@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Binary to Decimal Explorer</title>
+    <link rel="stylesheet" href="task-example.css" />
+    <script src="task-example.js" defer></script>
+  </head>
+  <body>
+    <main class="app">
+      <h1>Binary to Decimal Explorer</h1>
+      <p class="intro">
+        Click any bit to switch it between 0 and 1. Watch the decimal number and
+        the calculation update.
+      </p>
+
+      <h2 class="section-label">Choose a binary number</h2>
+      <div class="bits" id="bits" aria-label="Eight binary digits"></div>
+
+      <section class="result" aria-live="polite">
+        <div>
+          <small>Decimal value</small>
+          <div class="number" id="decimal">0</div>
+        </div>
+        <div>
+          <small>Binary number</small>
+          <div class="binary" id="binary">00000000</div>
+        </div>
+      </section>
+
+      <p class="equation" id="equation">All bits are 0, so the total is 0.</p>
+
+      <div class="controls">
+        <button id="clear" type="button">Clear all</button>
+        <button id="invert" type="button">Invert bits</button>
+        <button id="random" type="button">Random number</button>
+      </div>
+
+      <h2 class="section-label">Try the numbers from the task</h2>
+      <div class="presets">
+        <button class="preset" data-value="5" type="button">
+          A · 00000101
+        </button>
+        <button class="preset" data-value="10" type="button">
+          B · 00001010
+        </button>
+        <button class="preset" data-value="15" type="button">
+          C · 00001111
+        </button>
+        <button class="preset" data-value="16" type="button">
+          D · 00010000
+        </button>
+        <button class="preset" data-value="25" type="button">
+          E · 00011001
+        </button>
+      </div>
+
+      <section class="explanation">
+        <h2>How does it work?</h2>
+        <p>
+          Each position has a value. Starting from the right, the values double:
+          <strong>1, 2, 4, 8, 16, 32, 64, 128</strong>.
+        </p>
+        <p>
+          A bit set to <strong>1</strong> contributes its place value. A bit set
+          to <strong>0</strong> contributes nothing.
+        </p>
+        <div class="hint">
+          <strong>Example:</strong> 00000101 = 4 + 1 = <strong>5</strong>.
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
